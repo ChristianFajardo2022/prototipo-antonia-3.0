@@ -685,18 +685,19 @@ body:has(#home.is-chat) { overflow: hidden; }
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  border: 0;
-  background: var(--white);
-  color: #1d1c1c;
+  border: 1px solid rgba(255, 255, 255, .45);
+  background: transparent;
+  color: var(--white);
   display: grid;
   place-items: center;
   padding: 0;
   cursor: pointer;
-  transition: transform .22s cubic-bezier(.34, 1.56, .64, 1), background .18s ease, box-shadow .22s ease;
+  transition: transform .22s cubic-bezier(.34, 1.56, .64, 1), border-color .18s ease, background .18s ease, box-shadow .22s ease;
 }
 .action-hub:hover,
 .action-fan-wrap.is-open .action-hub {
-  background: #e4e7ea;
+  background: rgba(255, 255, 255, .08);
+  border-color: var(--white);
   transform: scale(1.05);
   box-shadow: 0 6px 20px rgba(126, 79, 255, .28);
 }
