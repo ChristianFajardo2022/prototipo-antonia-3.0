@@ -669,10 +669,11 @@ body:has(#home.is-chat) { overflow: hidden; }
   content: '';
   position: absolute;
   left: -8px;
-  bottom: -8px;
-  width: 136px;
-  height: 136px;
-  border-radius: 0 999px 0 32px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 140px;
+  height: 164px;
+  border-radius: 32px 999px 999px 32px;
   pointer-events: none;
 }
 .action-fan-wrap.is-open::before { pointer-events: auto; }
@@ -775,7 +776,7 @@ body:has(#home.is-chat) { overflow: hidden; }
   transform: translateY(-50%) translateX(0);
 }
 @media (max-width: 960px) {
-  .action-fan-wrap::before { left: auto; right: -8px; border-radius: 999px 0 32px 0; }
+  .action-fan-wrap::before { left: auto; right: -8px; top: auto; bottom: -8px; transform: none; width: 136px; height: 136px; border-radius: 999px 0 32px 0; }
   #expand.action-fan-item { --fan-x: -74px !important; --fan-y: -10px !important; }
   #fan-camera.action-fan-item { --fan-x: -56px !important; --fan-y: -58px !important; }
   #fan-pdf.action-fan-item { --fan-x: -8px !important; --fan-y: -78px !important; }
@@ -1675,9 +1676,9 @@ dialog p {
 <button class="round-button send" type="submit" aria-label="Enviar mensaje"><img src="assets/send.svg" alt="" width="16" height="16"></button>
 <div class="action-fan-wrap" id="action-fan-wrap">
   <div class="action-fan" id="action-fan" role="menu" aria-label="Acciones rápidas">
-    <button class="action-fan-item" id="expand" type="button" role="menuitem" aria-label="Hablar" aria-pressed="false" aria-controls="voice-capture" style="--fan-x:8px;--fan-y:-78px;--fan-delay:0ms"><img src="assets/input-microphone.svg" alt="" width="18" height="18"><span class="action-fan-tip">Hablar</span></button>
-    <button class="action-fan-item" id="fan-camera" type="button" role="menuitem" data-fan-accept="image/*" aria-label="Cámara" style="--fan-x:56px;--fan-y:-58px;--fan-delay:45ms"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg><span class="action-fan-tip">Cámara</span></button>
-    <button class="action-fan-item" id="fan-pdf" type="button" role="menuitem" data-fan-accept="application/pdf,.pdf" aria-label="Cargar PDF" style="--fan-x:74px;--fan-y:-10px;--fan-delay:90ms"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h2"/></svg><span class="action-fan-tip">PDF</span></button>
+    <button class="action-fan-item" id="expand" type="button" role="menuitem" aria-label="Hablar" aria-pressed="false" aria-controls="voice-capture" style="--fan-x:56px;--fan-y:-52px;--fan-delay:0ms"><img src="assets/input-microphone.svg" alt="" width="18" height="18"><span class="action-fan-tip">Hablar</span></button>
+    <button class="action-fan-item" id="fan-camera" type="button" role="menuitem" data-fan-accept="image/*" aria-label="Cámara" style="--fan-x:74px;--fan-y:-2px;--fan-delay:45ms"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg><span class="action-fan-tip">Cámara</span></button>
+    <button class="action-fan-item" id="fan-pdf" type="button" role="menuitem" data-fan-accept="application/pdf,.pdf" aria-label="Cargar PDF" style="--fan-x:56px;--fan-y:48px;--fan-delay:90ms"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/><path d="M9 11h2"/></svg><span class="action-fan-tip">PDF</span></button>
   </div>
   <button class="round-button action-hub" id="action-hub" type="button" aria-label="Más opciones" aria-haspopup="menu" aria-expanded="false" aria-controls="action-fan"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="18" cy="12" r="1.8"/></svg></button>
 </div>
